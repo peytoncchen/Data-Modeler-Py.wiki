@@ -1,2 +1,4 @@
 ## Welcome to the Data Modeler for Power Calculations Wiki!
 Data Modeler is an application designed to help scientists in the early-stages of designing an experiment with animal models or other subjects. It can generate data models to help scientists appropriately estimate the power of their experiment and adjust their experimental parameters accordingly. This application is an open-source project and you are welcome to clone the source code and add to or modify it.
+
+Check out the side page for **Running with Python 3** to run the application manually with Python 3 and the **Developer Documentation** if you wish to understand the source code organization.
