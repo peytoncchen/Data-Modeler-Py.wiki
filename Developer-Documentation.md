@@ -16,7 +16,7 @@ This program is build on top of the **PyQt5** GUI package. Static UI elements we
 - ```datamodeler.py```: Main file that handles all the button logic, user inputs, calls other files/functions
 - ```Mainwindow.ui```: File utilized by QtDesigner for static UI elements
 - ```modules/Mainwindow.py```: File generated from ```pyuic5``` that sets up bare-bones static UI components in usable Python file format
-- ```modules/autofillCP.py```: Functions utilized for Cartesian Product autofill feature for lower sample sizes, allows for full factorial design, uses ````itertools.product```
+- ```modules/autofillCP.py```: Functions utilized for Cartesian Product autofill feature for lower sample sizes, allows for full factorial design, uses ```itertools.product```
 - ```modules/autofillLD.py```: Functions utilized for Quasi-Random Low Discrepancy sequence algorithm, second option for auto-gen grid.
   - Check out this paper for more information: http://extremelearning.com.au/unreasonable-effectiveness-of-quasirandom-sequences/
 - ```modules/displaypd.py```: Holds class object for standard displaying of pandas dataframes in QTableViews, based on PyQt's MVC-like architecture
