@@ -24,5 +24,5 @@
   ```
   - If you want to compile into a single executable, you can use pyinstaller or py2exe (need to install yourself) or py2app (included in installing requirements.txt)
   ```
-  python3 py2appfiles/setup.py py2app
+  python3 freezingfiles/setup.py py2app
   ```
