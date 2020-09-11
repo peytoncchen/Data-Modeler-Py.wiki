@@ -27,12 +27,12 @@ This program is build on top of the **PyQt5** GUI package. Static UI elements we
 
 - ```modules/inputs.py```: Defines Inputs object, stores input data in various lists, handles functions for translating QLineEdit data to storing of data
   - s1Inputs (follows index values in order for Step 1 inputs)
-  - s2Obj and s2Inputs (two lists, one for labels, one for values, nested inside overall i.e. Cage, 2 would be [[Cage],[2]])
+  - s2Obj and s2Inputs (two lists, one for labels, one for values, nested inside overall i.e. Cage, 2 would be \[[Cage],[2]]\)
   - s3Obj and s3Inputs (follows index values in order for Step 3 inputs)
   - s4Obj and s4Inputs (follows index values in order for Step 4 inputs)
   - s4labelobj and s4labels (follows index values in order for Step 4 treatments labels, this may be empty since labels are optional)
   - s5Obj and s5Inputs (two lists, one for treatment assignments for all measurements, then lists in lists for blocking factor assignments)
-    - Example: 3 measurements with 3 treatments, and 2 blocking factors with values 2, 3, respectively: [[1, 2, 3], [[1, 1], [1, 2], [2, 3]]]
+    - Example: 3 measurements with 3 treatments, and 2 blocking factors with values 2, 3, respectively: \[[1, 2, 3], [[1, 1], [1, 2], [2, 3]]]\
 
 - ```modules/results.py```: Defines Results object, stores result data in various lists, handles functions for generating dependent variable values, error values, and some logic for storage
   - errorResults (# of lists determined by number of blocking factors, each list contains generated error values based on SD and blocking factor values)
