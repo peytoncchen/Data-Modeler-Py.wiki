@@ -22,9 +22,28 @@ This program is build on top of the **PyQt5** GUI package. Static UI elements we
 - ```modules/displaypd.py```: Holds class object for standard displaying of pandas dataframes in QTableViews, based on PyQt's MVC-like architecture
 - ```modules/exportxlsx.py```: Holds functions which allow for parsing all data from app, formatting, and exporting .xlsx files from the current session
 - ```modules/generateglm.py```: One of the most important files, contains all the functions necessary for GLM analysis of data and returns the results
-- ```modules/inputs.py```: Defines Inputs object, stores input data in various lists, handles functions for translating QLineEdit data to storing of data
-- ```modules/results.py```: Defines Results object, stores result data in various lists, handles functions for generating dependent variable values, error values, and some logic for storage
 - ```modules/textmanager.py```: Holds functions for the export buttons (export text file of runs and export SAS runs)
 - ```modules/verify.py```: Contains functions that verify user inputs in app or imported files to make sure they conform to the expected input
+
+- ```modules/inputs.py```: Defines Inputs object, stores input data in various lists, handles functions for translating QLineEdit data to storing of data
+  - s1Inputs (follows index values in order for Step 1 inputs)
+  - s2Obj and s2Inputs (two lists, one for labels, one for values, nested inside overall i.e. Cage, 2 would be [[Cage],[2]])
+  - s3Obj and s3Inputs (follows index values in order for Step 3 inputs)
+  - s4Obj and s4Inputs (follows index values in order for Step 4 inputs)
+  - s4labelobj and s4labels (follows index values in order for Step 4 treatments labels, this may be empty since labels are optional)
+  - s5Obj and s5Inputs (two lists, one for treatment assignments for all measurements, then lists in lists for blocking factor assignments)
+    - Example: 3 measurements with 3 treatments, and 2 blocking factors with values 2, 3, respectively: [[1, 2, 3], [[1, 1], [1, 2], [2, 3]]]
+
+- ```modules/results.py```: Defines Results object, stores result data in various lists, handles functions for generating dependent variable values, error values, and some logic for storage
+  - errorResults (# of lists determined by number of blocking factors, each list contains generated error values based on SD and blocking factor values)
+  - dVObjects and dVResults (follows index values in order for each measurement)
+  - multiRun (follows index values based on number of runs)
+  - resultframes (follows index values based on number of runs for pandas dataframes from pairwise t-test output)
+  - fresults (list of tuples for f-stat, p-value for each measurement)
+  - fpwrstring (converts and appends all f-stat, p-value tuples into one string to be displayed in power estimation box)
+  - pstring (power string for pairwise t-test to be displayed in power estimation box)
+  - fstring (converts all f-stat, p-value tuples into one string to be displayed in F-test box)
+
+
 
  
